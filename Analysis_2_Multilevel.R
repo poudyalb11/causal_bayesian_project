@@ -2,7 +2,7 @@
 # Analysis 2: Multi-level model (b_state)
 # Total effect of age on the 2024 vote, with varying state intercepts
 #
-# Runs after sections 1, 3 and 4 of the first script, which create dat_m, dpars and
+# Can be run after sections 1, 3 and 4 of the first script, which create dat_m, dpars and
 # cat_priors(). b_cat is loaded from fits/b_cat.rds.
 #
 # Why this is still a total-effect model: age has no causes in the DAG, so its
